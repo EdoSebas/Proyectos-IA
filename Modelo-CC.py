@@ -176,7 +176,7 @@ class ReconocimientoCedula:
                 caracteristicas = self.extraer_caracteristicas(doc_roi)
                 numero, confianza = self.reconocer_documento(caracteristicas)
                 
-                # Obtener color según confianza.
+                # Obtener color según confianza..
                 color = self.obtener_color_confianza(confianza)
                 
                 # Dibujar rectángulo
